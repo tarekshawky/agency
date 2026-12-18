@@ -17,15 +17,6 @@ export const projects = [
       url: 'https://albarzadxb.com/',
       alt: 'albarzadxb.com',
     },
-    {
-        id: 6,
-        title: 'Warehouse Management System',
-        description:
-          'A bilingual (Arabic/English) warehouse management system built with Next.js, featuring secure authentication, inventory tracking, and a clean, modern admin interface.',
-        image: '/system-warehouse.png',
-        url: 'https://system-warehouse.vercel.app/ar/login',
-        alt: 'Warehouse Management System login page',
-      },
       {
         id: 7,
         title: 'Dareè',
@@ -34,24 +25,6 @@ export const projects = [
         image: '/daree-eg.png',
         url: 'https://daree-eg.com',
         alt: 'Dareè website',
-      },
-      {
-        id: 8,
-        title: 'ShopEG',
-        description:
-          'ShopEG is a modern e-commerce storefront featuring category browsing, product listings with discount badges, and a clean, conversion-focused shopping experience.',
-        image: '/shopeg-ecommerce.png',
-        url: 'https://ecommerce-2-eight.vercel.app',
-        alt: 'ShopEG e-commerce website',
-      },
-      {
-        id: 9,
-        title: 'Business Management Platform',
-        description:
-          'An Arabic SaaS platform (منصة الأعمال) for small and medium businesses to manage customers, sales, and operations in one place — featuring CRM, team roles & permissions, quotes & invoices, task/project boards, and tiered pricing plans.',
-        image: '/sass-business-platform.png',
-        url: 'https://sass-dusky-seven.vercel.app',
-        alt: 'Business Management Platform website',
       },
       {
         id: 10,
@@ -89,56 +62,19 @@ export const projects = [
         ],
       },
       {
-        id: 12,
-        title: 'POSTATO — Human-Powered Advertising Network',
+        id: 15,
+        title: 'London Palms — Property Care for Overseas Owners',
         description:
-          'Two-sided advertising platform: businesses launch campaigns with their links, content and target area (country, city or Emirate), and real people publish them across Facebook, Instagram, TikTok, X, LinkedIn and WhatsApp. Campaign tracking for clicks and article views, publisher wallet and levels, English/Arabic, dark UI.',
-        image: '/postato.png',
-        url: 'https://postato-v1.vercel.app',
-        alt: 'POSTATO advertising network website',
+          'Bilingual (English/Arabic) website for a London property-care company serving overseas owners. Presents property care and asset protection, maintenance coordination, refurbishment and project management, cleaning, security arrangements and gardening, with a 3-step process, regular photo reports, a downloadable brochure and free-call booking. Built as a custom WordPress theme styled with Tailwind CSS.',
+        image: '/london-palms.png',
+        url: 'https://www.londonpalms.co.uk/en',
+        alt: 'London Palms property care website',
         tags: [
-          'Next.js',
-          'React',
-          'English + Arabic (RTL)',
-          'Dark UI',
-          'Campaign Tracking',
-          'Publisher Wallet',
-        ],
-      },
-      {
-        id: 13,
-        title: 'OSTA Services ERP — Live Demo',
-        description:
-          'Interactive demo of a 15-module ERP for a Dubai field-services company: dashboard with revenue by payment method (cash, Ziina, bank transfer), customers, quotations, orders, invoices, expenses, payroll, work reports, warranty certificates, technician cash wallets, vehicle and rental alerts, and financial reports with month/year filters. Sample data only.',
-        image: '/osta-erp-demo.png',
-        url: 'https://osta-services-erp-demo.vercel.app',
-        alt: 'OSTA Services ERP demo dashboard',
-        tags: [
-          'ERP Dashboard',
-          '15 Modules',
-          'Quotes → Invoices',
-          'Payroll',
-          'Cash Wallets',
-          'Sample Data',
-        ],
-      },
-      {
-        id: 14,
-        title: 'OSTA ERP — Case Study',
-        description:
-          'Arabic case study (with English toggle) on designing and building the ERP end to end as a solo developer: the problem, the constraints (UAE 5% VAT stored on each invoice, three payment channels, PIN login for technicians vs full login for the owner), cash-collection wallets, system-wide month/year filtering, and the hardest parts.',
-        image: '/osta-case-study.png',
-        url: 'https://osta-services-case-study.vercel.app',
-        alt: 'OSTA ERP case study page',
-        tags: [
-          'Case Study',
-          'Arabic (RTL) + English',
-          'Next.js',
-          'TypeScript',
-          'Prisma',
-          'PostgreSQL',
+          'WordPress',
           'Tailwind CSS',
+          'JavaScript',
+          'Custom Theme',
+          'English + Arabic (RTL)',
         ],
       },
   ];
-  
